@@ -64,3 +64,11 @@ A aplicação estará disponível em `http://localhost:5173`
 ## 📄 Licença
 
 Este projeto está sob a licença MIT.
+
+
+## Comandos git
+
+git add . -- adiciona as alterações ao repositório local
+git commit -m "mensagem"
+git push -- envio para o repositório remoto
+git pull -- atualiza o repositório local com o remoto

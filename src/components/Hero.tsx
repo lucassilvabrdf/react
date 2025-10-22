@@ -7,7 +7,7 @@ const Hero: React.FC = () => {
       <div className="hero-container">
         <div className="hero-content">
           <h1 className="hero-title">
-            Abel José da Silva <span className="highlight">React App</span>
+           Titulo <span className="highlight">React App</span>
           </h1>
           <p className="hero-description">
             Uma aplicação React moderna e responsiva, construída com as melhores práticas 
